@@ -1685,8 +1685,8 @@
   /* ---------------- 界面文字（中 / 英） ---------------- */
   const FOOT_ZH = document.getElementById("legfoot").textContent;
   const FOOT_EN = "Chinese territories follow official records, campaign histories and, in outline, vol. 8 of Tan Qixiang’s Historical Atlas of China; international and colonial borders start from modern boundaries revised for the period (the 38th parallel, the 50th parallel on Sakhalin, etc.); factions, base areas and front lines inside China are reconstructed from the control of cities and county towns and bounded along mountains and rivers, so they are only indicative. Hatching marks a gap between nominal and actual control: puppet regimes, regional strongmen nominally under the central government, protectorates and mandates, and the Communist border regions nominally under the Nationalist government. Battles, events and campaign routes are shown only for the months covered by the current snapshot.";
-  const FIT_EN = { cn: "China", all: "Asia", cz: "Long March", hb: "North China", db: "Manchuria", hd: "East China", hz: "Central China", hn: "South China", xn: "Southwest", xb: "Northwest",
-    xj: "Xinjiang", xz: "Tibet, Qinghai & Kham", mg: "Mongolia", cj: "Korea & Japan", kw: "Korean War", yz: "Indochina", sib: "Siberia", dny: "Mainland Southeast Asia", ny: "Malay Archipelago", tpy: "Pacific", nyy: "South Asia", zy: "Central Asia & Iran", xy: "West Asia" };
+  const FIT_EN = { cn: "China", all: "Asia", cz: "Long March", hb: "North China", db: "Northeast China", hd: "East China", hz: "Central China", hn: "South China", xn: "Southwest", xb: "Northwest",
+    xj: "Xinjiang", xz: "Xizang, Qinghai & Xikang", mg: "Mongolia", cj: "Korea & Japan", kw: "Korean War", yz: "Indochina", sib: "Siberia", dny: "Mainland Southeast Asia", ny: "Malay Archipelago", tpy: "Pacific", nyy: "South Asia", zy: "Central Asia & Iran", xy: "West Asia" };
   const FIT_ZH = Object.fromEntries([...document.querySelectorAll("#fit option")].map(o => [o.value, o.textContent]));
   function applyStatic() {
     const $ = id => document.getElementById(id);
